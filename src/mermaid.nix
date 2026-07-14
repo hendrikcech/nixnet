@@ -27,6 +27,7 @@ let
               (lib.optionalString (netemCfg.delayMs != null) "${toString netemCfg.delayMs}ms")
               (lib.optionalString (netemCfg.lossPercent != null) "${builtins.toJSON netemCfg.lossPercent}%loss")
               (lib.optionalString (netemCfg.rateMbit != null) "${toString netemCfg.rateMbit}Mbit/s")
+              (lib.optionalString (netemCfg.limit != null) "${toString netemCfg.limit}pkts")
             ]
           )
         );
