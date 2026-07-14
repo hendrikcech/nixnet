@@ -56,6 +56,7 @@ let
               (lib.optionalString (netemCfg.delayMs != null) "${toString netemCfg.delayMs}ms")
               (lib.optionalString (netemCfg.loss != null) (lossLabel netemCfg.loss))
               (lib.optionalString (netemCfg.rateMbit != null) "${toString netemCfg.rateMbit}Mbit/s")
+              (lib.optionalString (netemCfg.limit != null) "${toString netemCfg.limit}pkts")
             ]
           )
         );
