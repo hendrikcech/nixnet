@@ -60,7 +60,7 @@ let
           "("
           "  set +m"
           "  set -o pipefail"
-          "  stdbuf -oL ${exec}${scriptPath} 2>&1 | sed 's/^/${label}| /'"
+          "  stdbuf -oL ${exec}${scriptPath} 2>&1 | ${pkgs.gnused}/bin/sed -u 's/^/${label}| /'"
           ") &"
           "echo \"${label}| ${scriptName} (PID $!) started\""
           "PIDS[$!]=1"
